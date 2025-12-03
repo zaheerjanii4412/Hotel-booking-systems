@@ -1,0 +1,19 @@
+{
+  "name": "skardustay-main",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "start": "concurrently \"npm run dev-admin\" \"npm run dev-user\" \"npm run start-backend\"",
+  "dev-admin": "cd Admin && npm run dev",
+  "dev-user": "cd User && npm run dev",
+  "start-backend": "cd backend && npm start"
+}
+,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
